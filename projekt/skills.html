@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Főoldal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <div class="nav-overlay" id="navOverlay" onclick="closeNav()"></div>
+    <button class="hamburger" onclick="toggleNav()">☰</button>
+    <header class="header">Készségek</header>
+
+    <div class="also">
+      <nav class="nav" id="nav">
+        <a href="index.php" onclick="closeNav()">Főoldal</a>
+        <a href="rolam.html" onclick="closeNav()">Rólam</a>
+        <a href="about.html" onclick="closeNav()">Tanulmányok</a>
+        <a href="skills.html" onclick="closeNav()">Készségek</a>
+        <a href="hobbik.html" onclick="closeNav()">Hobbik</a>
+        <a href="oldalak.html" onclick="closeNav()">Kedvenc oldalak</a>
+        <a href="Contact.html" onclick="closeNav()">Elérhetőség</a>
+      </nav>
+
+      <div class="jobb">
+        <div class="skillsdata animate__animated animate__zoomIn">
+          <img src="images/html.png" />
+          <div class="skilsdataszoveg">
+            <p>
+              A HTML-t a főiskolán sajátítottam el, megértettem az
+              alapjait,viszont még vannak fejlesztendő részek.
+            </p>
+            <img
+              src="images/skill3.png"
+              style="width: 270px; height: 20px; margin-bottom: 0px"
+            />
+          </div>
+        </div>
+        <div class="skillsdata animate__animated animate__zoomIn">
+          <img src="images/chsarp.png" />
+          <div class="skilsdataszoveg">
+            <p>
+              a C# alapjait objektum orientált progmazoás és unity
+              játékfejlesztés terén sajátítottam el, de még van mit tanulnom
+              ezen a téren.
+            </p>
+            <img
+              src="images/skill2.png"
+              style="width: 270px; height: 20px; margin-bottom: 0px"
+            />
+          </div>
+        </div>
+        <div class="skillsdata animate__animated animate__zoomIn">
+          <img src="images/css.png" />
+          <div class="skilsdataszoveg">
+            <p>
+              A CSS stíluskezelését a HTML-lel együtt sajátítottam el az
+              információs technológia tantárgyból.
+            </p>
+            <img
+              src="images/skill3.png"
+              style="width: 270px; height: 20px; margin-bottom: 0px"
+            />
+          </div>
+        </div>
+        <div class="skillsdata animate__animated animate__zoomIn">
+          <img src="images/python.jpg" />
+          <div class="skilsdataszoveg">
+            <p>
+              A python volt az első programozási nyelv amellyel találkoztam,
+              megértettem a ciklusokat és a programozás alapjait.
+            </p>
+            <img
+              src="images/skill2.png"
+              style="width: 270px; height: 20px; margin-bottom: 0px"
+            />
+          </div>
+        </div>
+        <div class="skillsdata animate__animated animate__zoomIn">
+          <img src="images/c.png" />
+          <div class="skilsdataszoveg">
+            <p>
+              A C nyelvnek elsajáítottam az alapjait, viszont a összetett
+              programok írásában szükségem van még segítségre.
+            </p>
+            <img
+              src="images/skill1.png"
+              style="width: 270px; height: 20px; margin-bottom: 0px"
+            />
+          </div>
+        </div>
+        <div class="skillsdata animate__animated animate__zoomIn">
+          <img src="images/php.jpg" />
+          <div class="skilsdataszoveg">
+            <p>
+              Megértettem a PHP szintakszisát és képes vagyok használni a
+              HTML-lel együtt.
+            </p>
+            <img
+              src="images/skill2.png"
+              style="width: 270px; height: 20px; margin-bottom: 0px"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function toggleNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.toggle("active");
+        overlay.classList.toggle("active");
+      }
+
+      function closeNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.remove("active");
+        overlay.classList.remove("active");
+      }
+
+      // Kattintás a navigáción kívülre bezárja a menüt
+      document.addEventListener("click", function (event) {
+        const nav = document.getElementById("nav");
+        const hamburger = document.querySelector(".hamburger");
+        const overlay = document.getElementById("navOverlay");
+
+        if (!nav.contains(event.target) && !hamburger.contains(event.target)) {
+          nav.classList.remove("active");
+          overlay.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>

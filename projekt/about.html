@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Főoldal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <div class="nav-overlay" id="navOverlay" onclick="closeNav()"></div>
+    <button class="hamburger" onclick="toggleNav()">☰</button>
+    <header class="header">Tanulmányok</header>
+
+    <div class="also">
+      <nav class="nav" id="nav">
+        <a href="index.php" onclick="closeNav()">Főoldal</a>
+        <a href="rolam.html" onclick="closeNav()">Rólam</a>
+        <a href="about.html" onclick="closeNav()">Tanulmányok</a>
+        <a href="skills.html" onclick="closeNav()">Készségek</a>
+        <a href="hobbik.html" onclick="closeNav()">Hobbik</a>
+        <a href="oldalak.html" onclick="closeNav()">Kedvenc oldalak</a>
+        <a href="Contact.html" onclick="closeNav()">Elérhetőség</a>
+      </nav>
+
+      <div class="jobb2">
+        <div class="suli1 animate__animated animate__backInLeft">
+          <div class="kep2cont">
+            <img src="images/kep2.jpg" alt="Kép 2" />
+          </div>
+          <div class="suli1szoveg">
+            <h1>Általános iskola</h1>
+            <p>
+              Az általános iskolai tanulmányaimat Palicson végeztem, a Miroslav
+              Antić Általános Iskolába, ahol kitünő eredményekkel zártam a 8
+              évet.
+            </p>
+          </div>
+        </div>
+        <div class="suli2 animate__animated animate__backInRight">
+          <div class="suli1szoveg">
+            <h1>Gimnázium</h1>
+            <p>
+              A tanulmányaimat a szabadkai Svetozar Marković Gimnáziumban
+              folytattam, ahol megismerkedtem az informatika alapjaival.
+            </p>
+          </div>
+          <div class="kep2cont">
+            <img src="images/kep3.jpg" alt="Kép 3" />
+          </div>
+        </div>
+        <div class="suli3 animate__animated animate__backInDown">
+          <div class="suli1szoveg">
+            <h1>VTS</h1>
+            <p>
+              Jelenleg a <a href="https://www.vts.su.ac.rs">VTS</a>-n tanulok,
+              ahol az informatika területén mélyítem el a tudásomat, és számos
+              izgalmas projektben veszek részt, amely alapokat ad az
+              informatikai karrieremhez.
+            </p>
+          </div>
+          <div class="kep2cont">
+            <img src="images/vts.jpg" alt="VTS" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function toggleNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.toggle("active");
+        overlay.classList.toggle("active");
+      }
+
+      function closeNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.remove("active");
+        overlay.classList.remove("active");
+      }
+
+      // Kattintás a navigáción kívülre bezárja a menüt
+      document.addEventListener("click", function (event) {
+        const nav = document.getElementById("nav");
+        const hamburger = document.querySelector(".hamburger");
+        const overlay = document.getElementById("navOverlay");
+
+        if (!nav.contains(event.target) && !hamburger.contains(event.target)) {
+          nav.classList.remove("active");
+          overlay.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Főoldal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <div class="nav-overlay" id="navOverlay" onclick="closeNav()"></div>
+    <button class="hamburger" onclick="toggleNav()">☰</button>
+    <header class="header">Kedvenc oldalak</header>
+
+    <div class="also">
+      <nav class="nav" id="nav">
+        <a href="index.php" onclick="closeNav()">Főoldal</a>
+        <a href="rolam.html" onclick="closeNav()">Rólam</a>
+        <a href="about.html" onclick="closeNav()">Tanulmányok</a>
+        <a href="skills.html" onclick="closeNav()">Készségek</a>
+        <a href="hobbik.html" onclick="closeNav()">Hobbik</a>
+        <a href="oldalak.html" onclick="closeNav()">Kedvenc oldalak</a>
+        <a href="Contact.html" onclick="closeNav()">Elérhetőség</a>
+      </nav>
+
+      <div class="jobb">
+        <div class="oldalak">
+          <a href="https://www.spotify.com" target="_blank"
+            ><div class="oldalspoitfy animate__animated animate__fadeInUp">
+              A Spotify a mindennapjaim része, legyen szó edzésről, tanulásról
+              vagy kikapcsolódásról. Könnyen találok új zenéket és lejátszási
+              listákat a hangulatomhoz igazítva.
+            </div></a
+          >
+          <a href="https://www.youtube.com" target="_blank"
+            ><div class="oldalyoutube animate__animated animate__fadeInUp"">
+              A YouTube számomra egyszerre szórakozás és tanulás. Oktatóvideók,
+              tech tartalmak és játékos videók segítségével folyamatosan
+              fejlődhetek.
+            </div></a
+          >
+          <a href="https://www.facebook.com" target="_blank"
+            ><div class="oldalfacebook animate__animated animate__fadeInUp"">
+              A Facebookot kapcsolattartásra és hírek követésére használom.
+              Egyszerre tartom a kapcsolatot barátaimmal és családommal,
+              valamint követem az eseményeket a világban.
+            </div></a
+          >
+          <a href="https://www.reddit.com" target="_blank"
+            ><div class="oldalreddit animate__animated animate__fadeInUp"">
+              A Redditen különböző témákban találok hasznos információkat és
+              valódi felhasználói tapasztalatokat. Jó hely inspirálódásra,
+              tanulásra és új nézőpontok megismerésére.
+            </div></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function toggleNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.toggle("active");
+        overlay.classList.toggle("active");
+      }
+
+      function closeNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.remove("active");
+        overlay.classList.remove("active");
+      }
+
+      // Kattintás a navigáción kívülre bezárja a menüt
+      document.addEventListener("click", function (event) {
+        const nav = document.getElementById("nav");
+        const hamburger = document.querySelector(".hamburger");
+        const overlay = document.getElementById("navOverlay");
+
+        if (!nav.contains(event.target) && !hamburger.contains(event.target)) {
+          nav.classList.remove("active");
+          overlay.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>

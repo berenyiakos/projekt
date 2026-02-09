@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Főoldal</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <div class="nav-overlay" id="navOverlay" onclick="closeNav()"></div>
+    <button class="hamburger" onclick="toggleNav()">☰</button>
+    <header class="header">Hobbik</header>
+
+    <div class="also">
+      <nav class="nav" id="nav">
+        <a href="index.php" onclick="closeNav()">Főoldal</a>
+        <a href="rolam.html" onclick="closeNav()">Rólam</a>
+        <a href="about.html" onclick="closeNav()">Tanulmányok</a>
+        <a href="skills.html" onclick="closeNav()">Készségek</a>
+        <a href="hobbik.html" onclick="closeNav()">Hobbik</a>
+        <a href="oldalak.html" onclick="closeNav()">Kedvenc oldalak</a>
+        <a href="Contact.html" onclick="closeNav()">Elérhetőség</a>
+      </nav>
+
+      <div class="jobbhobbi">
+        <div class="gombok">
+          <a class="hobbigomb" href="hobbik.html">Edzés</a>
+          <a class="hobbigomb" href="hobbik1.html">Videojáték</a>
+        </div>
+
+        <div class="hobbi1 animate__animated animate__fadeInLeft">
+          <div style="display: flex; flex-direction: column">
+            <div
+              style="display: flex; flex-direction: row; align-items: center"
+            >
+              <div class="hobbi1kep">
+                <img src="images/gym.jpg" alt="Hobbi 1" />
+              </div>
+              <div style="display: flex; flex-direction: column">
+                <p style="margin-top: 15px; font-size: 23px">
+                  Az edzés számomra nem csak a fizikai fejlődésről szól, hanem a
+                  mentális erőről és a fegyelemről is. Rendszeresen járok
+                  edzőterembe, ahol az erőnövelés és az izomépítés a fő célom.
+                  Szeretem feszegetni a határaimat, miközben figyelek a helyes
+                  kivitelezésre és a folyamatos fejlődésre.
+                </p>
+                <p style="margin-top: 15px; font-size: 23px">
+                  Az edzés nem csak a fizikai egészségemet javítja, hanem segít
+                  stresszoldásban és a mentális jólét fenntartásában is.
+                  Számomra az edzés egyfajta meditáció, ahol a testem és az
+                  elmém egyaránt feltöltődhet.
+                </p>
+              </div>
+            </div>
+
+            <div class="lista">
+              <p style="padding-left: 15px">Kedvenc gyakorlataim</p>
+              <ul>
+                <li>Fekvenyomás</li>
+                <li>Húzódzkodás</li>
+                <li>Bicepsz hajlítás</li>
+                <li>Vállból nyomás</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function toggleNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.toggle("active");
+        overlay.classList.toggle("active");
+      }
+
+      function closeNav() {
+        const nav = document.getElementById("nav");
+        const overlay = document.getElementById("navOverlay");
+        nav.classList.remove("active");
+        overlay.classList.remove("active");
+      }
+
+      // Kattintás a navigáción kívülre bezárja a menüt
+      document.addEventListener("click", function (event) {
+        const nav = document.getElementById("nav");
+        const hamburger = document.querySelector(".hamburger");
+        const overlay = document.getElementById("navOverlay");
+
+        if (!nav.contains(event.target) && !hamburger.contains(event.target)) {
+          nav.classList.remove("active");
+          overlay.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>

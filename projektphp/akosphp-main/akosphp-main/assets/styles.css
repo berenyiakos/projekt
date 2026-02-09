@@ -1,0 +1,152 @@
+:root {
+  --bg-start: #f5f2ee;
+  --bg-end: #e9efe9;
+  --text: #1c1c1c;
+  --accent: #2f5d50;
+  --card: #ffffff;
+  --border: #ded7cf;
+  --shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  --shadow-soft: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Verdana", sans-serif;
+  background: linear-gradient(180deg, var(--bg-start), var(--bg-end));
+  color: var(--text);
+}
+
+.tarto {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.fejlec {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.fejlec h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 0.3px;
+}
+
+.navigacio {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.navigacio a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.bevezeto {
+  background: #fefcf9;
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+}
+
+.bevezeto-gombok {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gomb {
+  background: var(--accent);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  display: inline-block;
+}
+
+.gomb-korvonal {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}
+
+.info-racs {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  margin-top: 24px;
+}
+
+.kartya-racs {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.kartya {
+  background: var(--card);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e7e0d8;
+  box-shadow: var(--shadow);
+}
+
+.urlap-racs {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font: inherit;
+}
+
+.sikeres {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.hiba-lista {
+  color: #a4161a;
+}
+
+.lablec {
+  border-top: 1px solid var(--border);
+  margin-top: 40px;
+  background: var(--card);
+}
+
+@media (max-width: 720px) {
+  .tarto {
+    padding: 18px 0;
+  }
+
+  .fejlec h1 {
+    font-size: 22px;
+  }
+
+  .bevezeto {
+    padding: 20px;
+  }
+
+  .navigacio {
+    gap: 10px;
+  }
+}
